@@ -1,5 +1,6 @@
+{% load i18n %}
 <!DOCTYPE html>
-<html lang="en">
+<html lang=" LANGUAGE_CODE ">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -10,6 +11,15 @@
     <p>Modifications du paragraphe dirextement sur github</p>
 
     <p>{{ message }}</p>
+
+    <h1>TOus le contenu placées après est pour le test sur le i18n</h1>
+    <h1>{% trans "Bienvenue sur cette partie" %}</h1>
+    {% blocktrans  with name=user.username %}
+        Bonjour {{ name }}, ravi de vous revoir
+    {% endblocktrans %}
+
+    
+
     
 </body>
 </html>
